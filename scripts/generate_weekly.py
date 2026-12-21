@@ -77,7 +77,7 @@ def count_week_full(channel_id):
     count, speakers, daily, user_counts, samples = 0, set(), collections.Counter(), collections.Counter(), []
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)
     before = None
-    for _ in range(60):
+    for _ in range(400):
         msgs = fetch(channel_id, before)
         if not msgs or not isinstance(msgs, list): break
         for m in msgs:
@@ -98,12 +98,13 @@ def count_week_full(channel_id):
                         samples.append((dt.strftime("%Y-%m-%d"), f"[{uname}]: {ct}"))
             else: return count, speakers, daily, user_counts, balanced_sample(samples, 30)
         before = msgs[-1]["id"]
+    print(f"⚠️ #{channel_id}: 翻页达到上限，计数可能偏低")
     return count, speakers, daily, user_counts, balanced_sample(samples, 30)
 
 def quick_count(channel_id):
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)
     count, before = 0, None
-    for _ in range(30):
+    for _ in range(120):
         msgs = fetch(channel_id, before)
         if not msgs or not isinstance(msgs, list): break
         for m in msgs:
