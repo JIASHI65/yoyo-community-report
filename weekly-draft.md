@@ -1,20 +1,20 @@
-# 📊 Yoyo Creative Studio 周报 · 12/07-12/14
+# 📊 Yoyo Creative Studio 周报 · 12/14-12/21
 
-📢 creators-exchange：**6,000** 条（👥 64人）
-🗣️ 全频道总计：**6,253** 条 · 日均 **893** 条
-🆕 新发言：17人 · 🔄 回流：47人
+📢 creators-exchange：**6,000** 条（👥 81人）
+🗣️ 全频道总计：**6,081** 条 · 日均 **868** 条
+🆕 新发言：20人 · 🔄 回流：61人
 
 🤖 **LLM 深度分析**
-🔥 热议：多平台投稿与月度奖励、海外周边配送与进口申报、新人进入社群后的信息负荷
-💬 情绪：基于本周抽样消息估计，积极或友好情绪约70%，中性与焦虑、疲惫等负面情绪约30%，不代表全频道比例。积极关键词包括 welcome、love、cute、support、help；负面关键词包括 overwhelmed、burnt out、intimidated、worried、waiting。与上周变化无法由当前样本可靠判断，但本周同时出现活跃互赞和新人信息过载，说明参与意愿仍在，承载能力存在压力。
-⚠️ 痛点：投稿规则的核心痛点是“同一内容跨平台是否分别计数”需要依赖成员解释；lin.bean17 认为 Facebook、TikTok、Instagram 的三个链接可算三次，synchranicity 则提醒单平台也能完成。规则本身可能造成新人误以为必须多平台经营，影响低资源或时间有限的创作者。；15 次月度投稿与 Shellies、Premium monthly card 的对应关系被成员补充说明，但样本没有展示完整的计数周期、重复内容限制或漏交链接后的处理方式。对新人而言，奖励目标和操作要求分散在聊天中，容易出现达到发布量却未正确提交的风险。
-🌟 亮点：moreartxlesswar 花一天补看自12月1日起的链接，显示长期沉淀内容也有回访价值。；skyopens 用最后一枚 Advent cookie 号召成员为节日装饰作品互动，形成季节性集体活动。
+🔥 热议：十二月积分截点与投稿困惑、互动达标压力与求赞边界线、奖励兑换与周边物流疑问多
+💬 情绪：样本内正向约55%、负向25%、中性20%；关键词为互助、截止焦虑、求赞、隐私顾虑、物流安心。无上周样本，不能判断环比；仅见截止日前焦虑与换平台讨论冒头。
+⚠️ 痛点：bennicola问12月发布是否到1月1日才计分，emmyclaire纠结节日帖是否留到加成日；breezybgames不知是否把12月每条链接从备忘录一次性提交、合作帖是否另交。截止前信息不清会放大漏交/重复提交风险，样本中仅jellybearart补充15天月卡线索。；lin.bean17为首月40点求IG关注，imperatriix与nocturnalsophist为圣诞赛/提交前求赞，bennicola称首月急攒互动；lunairanova称Reddit互动难。样本中有成员提醒每人帖下只评一次、刷互动不允许，显示互助与操纵边界压力。
+🌟 亮点：jannwinn说宠物频道让心满，moreartxlesswar分享给猫留纸箱过圣诞，宠物日常成为减压场。；ashythepumpkin连遭猫吐、狗腹泻、摔伤手臂，仍收到jannwinn等安慰，生活互助升温。
 
 📡 **频道 TOP 5**：
 1. #creators-exchange: 6,000条
-2. #show-pet: 222条
-3. #show-merch: 28条
-4. #bulletin-board: 2条
-5. #creator-tier-system: 1条
+2. #show-pet: 54条
+3. #show-merch: 25条
+4. #bulletin-board: 1条
+5. #refer-a-friend: 1条
 
 🌐 查看完整周报：https://jiashi65.github.io/yoyo-community-report/weekly.html
